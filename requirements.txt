@@ -1,0 +1,19 @@
+# Quantum k-NN Implementation Requirements
+# Python 3.10.18
+
+# Core numerical computing
+numpy==1.24.3
+
+# Quantum computing framework
+qiskit==0.45.3
+qiskit-aer==0.13.3
+
+# Data manipulation and analysis
+pandas==2.0.3
+
+# Visualization
+matplotlib==3.7.5
+
+# Optional: For Jupyter notebook support
+# jupyter==1.0.0
+# ipykernel==6.25.0
